@@ -43,6 +43,6 @@ RigPulse stays in the tray next to your clock. When a new version is out, an **U
 
 ## Buy me a coffee
 
-If RigPulse helped you out, you can buy me a coffee on PayPal: **bcnorrisqvc@gmail.com**
+If RigPulse helped you out, you can **[buy me a coffee on PayPal](https://paypal.me/BrendanNorris92)**.
 
 Thanks for trying it!
